@@ -1,66 +1,143 @@
-# 📊 CodeAlpha Data Analytics Internship
+# 📊 DATA ANALYTICS PORTFOLIO
+### CodeAlpha Internship Projects | Python | Data Analytics
 
-### Python | Web Scraping | Exploratory Data Analysis | Data Visualization
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-purple?style=for-the-badge&logo=pandas"/>
+  <img src="https://img.shields.io/badge/BeautifulSoup-Web%20Scraping-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-Visualization-orange?style=for-the-badge"/>
+</p>
 
-Welcome to my **CodeAlpha Data Analytics Internship Projects** repository!
-
-This repository showcases three practical data analytics projects developed using Python, covering data collection, exploration, analysis, and visualization.
-
----
-
-## 🚀 Projects
-
-### 1. Web Scraping
-- Extracted book information from Books to Scrape website.
-- Collected book titles, prices, ratings, and availability.
-- Scraped 1,000 book records.
-- Exported the collected data into CSV format.
-
-**File:** `web_scraping.py`
-
-### 2. Exploratory Data Analysis (EDA)
-- Explored dataset structure and data types.
-- Checked missing values.
-- Performed statistical analysis.
-- Analyzed book prices and ratings.
-- Identified patterns and distributions.
-
-**File:** `eda_analysis.py`
-
-### 3. Data Visualization
-Created five visualizations to understand the dataset:
-
-- Book Rating Distribution
-- Book Price Distribution
-- Top 10 Expensive Books
-- Rating vs Price Analysis
-- Book Availability Analysis
-
-**File:** `data_visualization.py`
+<p align="center">
+  **Turning Raw Data Into Meaningful Insights**
+</p>
 
 ---
 
-## 🛠️ Technologies Used
+## 👨‍💻 About This Repository
 
-| Technology | Purpose |
+Welcome to my Data Analytics Internship Projects repository!
+
+This repository showcases three practical projects completed as part of the **CodeAlpha Data Analytics Internship**.
+
+Using Python and its powerful data analytics libraries, I explored the complete data workflow — from collecting raw data to analyzing patterns and creating meaningful visualizations.
+
+## 📌 Project Highlights
+
+| Project | Description |
+|---|---|
+| Web Scraping | Extracted 1,000 book records |
+| Exploratory Data Analysis | Explored prices, ratings and data quality |
+| Data Visualization | Created 5 analytical charts |
+
+---
+
+# 🚀 PROJECT 01 — WEB SCRAPING
+
+**Objective:** Extract structured book information from a website using Python.
+
+### Key Features
+- Extracted 1,000 book records.
+- Collected book titles and prices.
+- Extracted ratings and availability.
+- Stored structured data in CSV format.
+
+**Technologies:** Python, Requests, BeautifulSoup, Pandas.
+
+**Source:** [Books to Scrape](https://books.toscrape.com/)
+
+📁 Python File: `web_scraping.py`
+
+📄 Dataset: `scraped_books.csv`
+
+---
+
+# 📊 PROJECT 02 — EXPLORATORY DATA ANALYSIS
+
+**Objective:** Understand the dataset and discover useful patterns through statistical analysis.
+
+### Analysis Performed
+- Dataset structure and dimensions.
+- Data types and missing values.
+- Statistical summary.
+- Average, minimum and maximum prices.
+- Rating distribution.
+- Price distribution.
+
+**Technologies:** Python, Pandas, Matplotlib, Seaborn.
+
+📁 Python File: `eda_analysis.py`
+
+### EDA Visualizations
+
+**Rating Distribution**
+
+![Rating Distribution](rating_distribution.png)
+
+**Price Distribution**
+
+![Price Distribution](price_distribution.png)
+
+**Top 10 Expensive Books**
+
+![Top 10 Books](top_10_books.png)
+
+---
+
+# 📈 PROJECT 03 — DATA VISUALIZATION
+
+**Objective:** Transform analytical data into meaningful and easy-to-understand visualizations.
+
+### Visualizations Created
+
+**1. Book Rating Distribution**
+
+![Rating](visual_rating.png)
+
+**2. Book Price Distribution**
+
+![Price](visual_price.png)
+
+**3. Top 10 Expensive Books**
+
+![Top 10](visual_top10.png)
+
+**4. Rating vs Price Analysis**
+
+![Rating Price](visual_rating_price.png)
+
+**5. Book Availability Analysis**
+
+![Availability](visual_availability.png)
+
+**Technologies:** Matplotlib, Seaborn, Pandas.
+
+📁 Python File: `data_visualization.py`
+
+---
+
+# 🛠️ TECHNOLOGY STACK
+
+| Technology | Application |
 |---|---|
 | Python | Programming |
-| Pandas | Data Analysis |
+| Requests | HTTP Requests |
 | BeautifulSoup | Web Scraping |
-| Requests | Website Data Collection |
+| Pandas | Data Manipulation |
 | Matplotlib | Data Visualization |
-| Seaborn | Statistical Visualization |
+| Seaborn | Statistical Charts |
 
 ---
 
-## 📂 Project Structure
+# 📂 REPOSITORY STRUCTURE
 
 ```text
-CodeAlpha_WebScraping/
+CodeAlpha_DataAnalytics/
 │
 ├── web_scraping.py
 ├── eda_analysis.py
 ├── data_visualization.py
+│
 ├── scraped_books.csv
 │
 ├── rating_distribution.png
@@ -78,15 +155,27 @@ CodeAlpha_WebScraping/
 
 ---
 
-## ⚙️ Installation
+# ⚙️ INSTALLATION & EXECUTION
 
-Install the required Python libraries:
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/RAHULRAIGAR/CodeAlpha_DataAnalytics.git
+```
+
+### 2. Navigate to Project
+
+```bash
+cd CodeAlpha_DataAnalytics
+```
+
+### 3. Install Dependencies
 
 ```bash
 pip install requests beautifulsoup4 pandas matplotlib seaborn
 ```
 
-## ▶️ Run the Projects
+### 4. Execute Projects
 
 ```bash
 python web_scraping.py
@@ -96,23 +185,33 @@ python data_visualization.py
 
 ---
 
-## 🎯 Internship Details
+# 🎯 KEY LEARNINGS
 
-- **Organization:** CodeAlpha
-- **Domain:** Data Analytics
-- **Projects Completed:** 3
-- **Language:** Python
+Through these projects, I gained practical experience in:
 
----
-
-## 👨‍💻 Author
-
-**Rahul Raigar**
-
-Data Analytics Enthusiast
+- Collecting data from websites.
+- Handling and cleaning datasets.
+- Performing exploratory data analysis.
+- Understanding statistical patterns.
+- Creating professional visualizations.
+- Working with Python analytics libraries.
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository!
+# 👨‍💻 ABOUT THE AUTHOR
 
-**Thank you for visiting!**
+**RAHUL RAIGAR**
+
+Data Analytics Enthusiast | Python | Data Visualization
+
+🔗 GitHub: [RAHULRAIGAR](https://github.com/RAHULRAIGAR)
+
+---
+
+<p align="center">
+  ⭐ If you find this repository useful, consider giving it a star!
+</p>
+
+<p align="center">
+  **THANK YOU FOR VISITING!**
+</p>
